@@ -29,19 +29,19 @@ Main repository: `https://github.com/KurayiChawatama/Ulurover-Minilab`
 
 ![GitHub repository page showing the Fork button](./Images/Contributing/github-fork-button.png)
 
-Caption: Locate and select **Fork**.
+*Locate and select **Fork**.*
 
 **Screenshot — Fork configuration page**
 
 ![GitHub fork configuration page](./Images/Contributing/github-fork-configuration.png)
 
-Caption: Choose your account and create the fork.
+*Choose your account and create the fork.*
 
 **Screenshot — HTTPS clone URL**
 
 ![GitHub Code menu showing the HTTPS clone URL](./Images/Contributing/github-clone-url.png)
 
-Caption: Copy the URL from the **Code** menu.
+*Copy the URL from the **Code** menu.*
 
 ## Add the upstream remote
 
@@ -100,13 +100,13 @@ Example:
 
 ![GitHub branch selector showing a feature branch](./Images/Contributing/github-branch-selector.png)
 
-Caption: Select the branch containing the feature changes before opening a pull request.
+*Select the branch containing the feature changes before opening a pull request.*
 
 **Screenshot — Feature branch on GitHub**
 
 ![GitHub repository showing the feature branch](./Images/Contributing/github-feature-branch.png)
 
-Caption: Confirm that the feature branch is selected and contains the intended changes.
+*Confirm that the feature branch is selected and contains the intended changes.*
 
 Review edits before committing:
 
@@ -152,13 +152,13 @@ After pushing your feature branch, open your fork on GitHub. Select **Contribute
 
 ![GitHub Contribute menu](./Images/Contributing/github-contribute-menu.png)
 
-Caption: Open the contribution options for the selected feature branch.
+*Open the contribution options for the selected feature branch.*
 
 **Screenshot — Open pull request option**
 
 ![GitHub Open pull request option](./Images/Contributing/github-open-pull-request.png)
 
-Caption: Select **Open pull request** to begin the PR.
+*Select **Open pull request** to begin the PR.*
 
 On the pull request page:
 
@@ -174,7 +174,7 @@ On the pull request page:
 
 ![GitHub pull request form](./Images/Contributing/github-pull-request-form.png)
 
-Caption: Confirm the base and compare branches, then complete the title and description.
+*Confirm the base and compare branches, then complete the title and description.*
 
 ## Keep a pull request current
 
