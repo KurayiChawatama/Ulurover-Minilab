@@ -25,19 +25,19 @@ Main repository: `https://github.com/KurayiChawatama/Ulurover-Minilab`
 
 `git remote -v`
 
-**Screenshot placeholder — GitHub repository page and Fork button**
+**Screenshot — GitHub repository page and Fork button**
 
 ![GitHub repository page showing the Fork button](./Images/Contributing/github-fork-button.png)
 
 Caption: Locate and select **Fork**.
 
-**Screenshot placeholder — Fork configuration page**
+**Screenshot — Fork configuration page**
 
 ![GitHub fork configuration page](./Images/Contributing/github-fork-configuration.png)
 
 Caption: Choose your account and create the fork.
 
-**Screenshot placeholder — HTTPS clone URL**
+**Screenshot — HTTPS clone URL**
 
 ![GitHub Code menu showing the HTTPS clone URL](./Images/Contributing/github-clone-url.png)
 
@@ -76,10 +76,6 @@ Update local `main` before starting work:
 The `--ff-only` option avoids accidental merge commits. Update your fork too:
 
 `git push origin main`
-
-**Screenshot placeholder — Fetching upstream**
-
-> Add screenshot here. Caption: Fetch the latest upstream commits before working.
 
 ## Create a branch and make changes
 
