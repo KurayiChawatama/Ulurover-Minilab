@@ -157,6 +157,10 @@ The most complex subsystem, performing two main experiment categories:
 - Real-time rock classification
 - Test tube color change documentation 
 
+## Contributing
+
+See the [Contributor Guide](./CONTRIBUTING.md) for forking, cloning, syncing with upstream, and opening pull requests.
+
 ## Team
 
 **2026 Science Team:**
