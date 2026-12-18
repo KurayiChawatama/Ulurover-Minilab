@@ -38,6 +38,10 @@ The minilab consists of three interconnected sections that communicate with each
 ### System Diagram
 
 <div style="text-align: center;">
+    <img src="./Images/Readme/Minilab-Labled.svg" alt="Labeled Minilab Schematic" title="Labeled ULUROVER Minilab Schematic" width="800"/>
+</div>
+
+<div style="text-align: center;">
     <img src="./Images/Readme/Minilab-Diagram.svg" alt="System Architecture Diagram" title="ULUROVER Minilab System Architecture" width="800"/>
 </div>
 
