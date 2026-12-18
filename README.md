@@ -37,17 +37,15 @@ The minilab consists of three interconnected sections that communicate with each
 
 ### System Diagram
 
-<div style="text-align: center;">
-    <img src="./Images/Readme/Minilab-Sketch.png" alt="Minilab Concept Sketch" title="ULUROVER Minilab Concept Sketch" width="800"/>
-</div>
+Our ARC 2026 video report of the science payload can be viewed [here](https://youtu.be/q1rbrwA-JfM?t=311), with the minilab concept shown at **5:11 (311 seconds)**.
 
-<div style="text-align: center;">
-    <img src="./Images/Readme/Minilab-Labled.svg" alt="Labeled Minilab Schematic" title="Labeled ULUROVER Minilab Schematic" width="800"/>
-</div>
-
-<div style="text-align: center;">
-    <img src="./Images/Readme/Minilab-Diagram.svg" alt="System Architecture Diagram" title="ULUROVER Minilab System Architecture" width="800"/>
-</div>
+<table>
+  <tr>
+    <td align="center"><strong>Minilab Concept Sketch</strong><br/><img src="./Images/Readme/Minilab-Sketch.png" alt="Minilab Concept Sketch" title="ULUROVER Minilab Concept Sketch" width="300"/></td>
+    <td align="center"><strong>Labeled Minilab Schematic</strong><br/><img src="./Images/Readme/Minilab-Labled.svg" alt="Labeled Minilab Schematic" title="Labeled ULUROVER Minilab Schematic" width="300"/></td>
+    <td align="center"><strong>System Architecture Diagram</strong><br/><img src="./Images/Readme/Minilab-Diagram.svg" alt="System Architecture Diagram" title="ULUROVER Minilab System Architecture" width="300"/></td>
+  </tr>
+</table>
 
 The diagram above illustrates the complete system architecture showing the interconnections between:
 - **Weather Station** (top): Separate Arduino Nano with environmental sensors and SD logging
