@@ -27,15 +27,21 @@ Main repository: `https://github.com/KurayiChawatama/Ulurover-Minilab`
 
 **Screenshot placeholder — GitHub repository page and Fork button**
 
-> Add screenshot here. Caption: Locate and select **Fork**.
+![GitHub repository page showing the Fork button](./Images/Contributing/github-fork-button.png)
+
+Caption: Locate and select **Fork**.
 
 **Screenshot placeholder — Fork configuration page**
 
-> Add screenshot here. Caption: Choose your account and create the fork.
+![GitHub fork configuration page](./Images/Contributing/github-fork-configuration.png)
+
+Caption: Choose your account and create the fork.
 
 **Screenshot placeholder — HTTPS clone URL**
 
-> Add screenshot here. Caption: Copy the URL from the **Code** menu.
+![GitHub Code menu showing the HTTPS clone URL](./Images/Contributing/github-clone-url.png)
+
+Caption: Copy the URL from the **Code** menu.
 
 ## Add the upstream remote
 
@@ -81,7 +87,30 @@ Do not work directly on `main`:
 
 `git switch -c descriptive-change-name`
 
-Example: `git switch -c improve-wetlab-readme`
+Name branches after the feature or fix they contain. Use lowercase words separated by hyphens:
+
+- `add-weatherstation-documentation`
+- `improve-wetlab-dashboard`
+- `fix-sensor-data-parser`
+- `add-contributor-guide`
+
+Avoid names such as `test`, `changes`, or `my-branch`, because they do not explain the purpose of the work.
+
+Example:
+
+`git switch -c improve-wetlab-readme`
+
+**Screenshot — Selecting a feature branch**
+
+![GitHub branch selector showing a feature branch](./Images/Contributing/github-branch-selector.png)
+
+Caption: Select the branch containing the feature changes before opening a pull request.
+
+**Screenshot — Feature branch on GitHub**
+
+![GitHub repository showing the feature branch](./Images/Contributing/github-feature-branch.png)
+
+Caption: Confirm that the feature branch is selected and contains the intended changes.
 
 Review edits before committing:
 
@@ -121,19 +150,35 @@ Run checks again after rebasing.
 
 ## Open a pull request
 
-1. Open your fork on GitHub and select **Compare & pull request**.
-2. Set the base repository to `KurayiChawatama/Ulurover-Minilab`.
-3. Set the base branch to `main`.
-4. Use a clear title and describe the change, tests, and hardware requirements.
-5. Submit the pull request for review.
+After pushing your feature branch, open your fork on GitHub. Select **Contribute**, then choose **Open pull request**.
 
-**Screenshot placeholder — Pull request branch selection**
+**Screenshot — Contribute menu**
 
-> Add screenshot here. Caption: The project `main` branch is the base; your fork branch is the compare branch.
+![GitHub Contribute menu](./Images/Contributing/github-contribute-menu.png)
 
-**Screenshot placeholder — Pull request description**
+Caption: Open the contribution options for the selected feature branch.
 
-> Add screenshot here. Caption: Summarize the change and validation steps.
+**Screenshot — Open pull request option**
+
+![GitHub Open pull request option](./Images/Contributing/github-open-pull-request.png)
+
+Caption: Select **Open pull request** to begin the PR.
+
+On the pull request page:
+
+1. Set the base repository to `KurayiChawatama/Ulurover-Minilab`.
+2. Set the base branch to `main`.
+3. Set the compare/head repository to your fork.
+4. Select the feature branch containing your changes.
+5. Confirm that GitHub reports the changes can be merged and that the file list is correct.
+6. Use a clear title and briefly describe what was changed. Include relevant tests and hardware requirements when applicable.
+7. Submit the pull request for review.
+
+**Screenshot — Pull request form**
+
+![GitHub pull request form](./Images/Contributing/github-pull-request-form.png)
+
+Caption: Confirm the base and compare branches, then complete the title and description.
 
 ## Keep a pull request current
 
@@ -145,10 +190,8 @@ Run checks again after rebasing.
 
 Use `--force-with-lease`, never a blind force push.
 
-## Project-specific notes
-
-_Reserved for project setup, hardware safety, testing procedures, and directory-specific guidance._
-
 ## Review and merge process
 
-_Reserved for maintainer review rules, required approvals, and merge conventions._
+Pull requests are reviewed and merged once a week during team meetings, or sooner at the captain's discretion when appropriate.
+
+Every pull request should briefly explain what was changed so the team can review it efficiently. Contributors may be asked to clarify the implementation, provide testing information, or make follow-up changes before merging.
