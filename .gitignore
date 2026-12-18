@@ -2,3 +2,15 @@
 Rock-Classification-Algorithm/Inference/calibration_data/
 Rock-Classification-Algorithm/Inference/ONNX-HEF-Conversion/calibration_npy/
 Rock-Classification-Algorithm/Inference/ONNX-HEF-Conversion/calibration_npy/**
+
+# Local development environments and editor settings
+.venv/
+.vscode/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Generated data from the isolated simulation demo
+Simulated-Data-Demo/media/
+Simulated-Data-Demo/*.csv
