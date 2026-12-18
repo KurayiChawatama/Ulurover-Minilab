@@ -62,9 +62,12 @@ The diagram above illustrates the complete system architecture showing the inter
 
 The weather station provides real-time atmospheric monitoring from the highest point of the rover. Running on an Arduino Nano-based PCB, it continuously collects environmental data.
 
-<div style="text-align: center;">
-    <img src="./Images/Readme/Weatherstation-PCB.jpg" alt="Weather Station PCB Wiring Diagram" title="Weather Station PCB Wiring Diagram" width="800"/>
-</div>
+<table>
+  <tr>
+    <td align="center"><strong>Weather Station 3D Model</strong><br/><img src="./Images/Readme/Weatherstation-3D-Model.png" alt="Weather Station 3D Model" title="Weather Station 3D Model" width="400"/></td>
+    <td align="center"><strong>Weather Station PCB</strong><br/><img src="./Images/Readme/Weatherstation-PCB.jpg" alt="Weather Station PCB Wiring Diagram" title="Weather Station PCB Wiring Diagram" width="500"/></td>
+  </tr>
+</table>
 
 **Monitored Metrics:**
 
@@ -91,9 +94,12 @@ The weather station provides real-time atmospheric monitoring from the highest p
 
 The wetlab is the core experimental platform, autonomously conducting soil and rock analysis. It comprises three integrated subsystems:
 
-<div style="text-align: center;">
-    <img src="./Images/Readme/Minilab-PCB.png" alt="Minilab PCB Wiring Diagram" title="Minilab PCB Wiring Diagram" width="800"/>
-</div>
+<table>
+  <tr>
+    <td align="center"><strong>Minilab 3D Model</strong><br/><img src="./Images/Readme/Minilab-3D-Model.png" alt="Minilab 3D Model" title="Minilab 3D Model" width="500"/></td>
+    <td align="center"><strong>Minilab PCB</strong><br/><img src="./Images/Readme/Minilab-PCB.png" alt="Minilab PCB Wiring Diagram" title="Minilab PCB Wiring Diagram" width="500"/></td>
+  </tr>
+</table>
 
 #### 2.1 Soil and Rock Weighing Mechanism
 
