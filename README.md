@@ -5,17 +5,30 @@
 </div>
 
 ## Table of Contents
-- [Overview](#overview)
-- [System Architecture](#system-architecture)
-- [Key Components](#key-components)
-  - [Weather Station](#1-weather-station)
-  - [Onboard Minilab (Wetlab)](#2-onboard-minilab-wetlab)
-  - [Rock Identification & Camera Module](#3-rock-identification--camera-module)
-- [Team](#team)
+- [ULUROVER Minilab](#ulurover-minilab)
+  - [Table of Contents](#table-of-contents)
+  - [Overview](#overview)
+    - [Project Goals](#project-goals)
+    - [Development Status](#development-status)
+  - [System Architecture](#system-architecture)
+    - [System Diagram](#system-diagram)
+  - [Key Components](#key-components)
+    - [1. Weather Station](#1-weather-station)
+    - [2. Onboard Minilab (Wetlab)](#2-onboard-minilab-wetlab)
+      - [2.1 Soil and Rock Weighing Mechanism](#21-soil-and-rock-weighing-mechanism)
+      - [2.2 Solution-Based Soil Experiments](#22-solution-based-soil-experiments)
+      - [2.3 Rock Identification \& Camera Module](#23-rock-identification--camera-module)
+  - [Contributing](#contributing)
+  - [Future Directions](#future-directions)
+    - [2028 Minilab Goals](#2028-minilab-goals)
+  - [Team](#team)
+    - [2026-27 Science Team](#2026-27-science-team)
+    - [2025-26 Science Team](#2025-26-science-team)
+  
 
 ## Overview
 
-This repository contains the minilab project for the [ULUROVER Team](https://www.linkedin.com/company/ulurover-team/posts/?feedView=all) Science division at Uludağ University for the 2026 competition season.
+This repository contains the minilab project for the [ULUROVER Team](https://www.linkedin.com/company/ulurover-team/posts/?feedView=all) Science division at Uludağ University for the 2026 and 2027 competition season.
 
 ### Project Goals
 
@@ -23,7 +36,7 @@ This project builds upon [last year's semi-autonomous minilab](https://github.co
 
 ### Development Status
 
-⚠️ **Work in Progress** - Expected completion: Early 2026
+⚠️ **Work in Progress** - Expected completion: Early 2027
 
 The documentation is actively being developed and may change frequently.
 
@@ -181,12 +194,25 @@ The most complex subsystem, performing two main experiment categories:
 
 See the [Contributor Guide](./CONTRIBUTING.md) for forking, cloning, syncing with upstream, and opening pull requests.
 
+## Future Directions
+
+### 2028 Minilab Goals
+
+- **Magnetic field and radiation mapping:** Add magnetic-field sensors and, if feasible, a Geiger counter or other radiation sensor. Measurements will be plotted over a map of the rover's path to support geological analysis.
+- **Portable spectrometry:** Build a low-cost Raspberry Pi spectrometer based on [PySpectrometer](https://github.com/leswright1977/PySpectrometer) (approximately $100) to help identify the elements present in rocks and soil. See the [demonstration video](https://www.youtube.com/watch?v=Tw3HJEhE2dI).
+
 ## Team
 
-**2026 Science Team:**
+### 2026-27 Science Team
 
-- [Kurayi Chawatama](https://github.com/KurayiChawatama) - Science Team Leader
+- [Kurayi Chawatama](https://github.com/KurayiChawatama) - Ulurover Team Captain
+- [Toprak Alkaya](https://github.com/Topraka18k) - Science Team Captain
+- [Meryem Ergün](https://github.com/merimikris)
+- [Umut Demirbaş](https://github.com/Umutdmrbs)
+
+### 2025-26 Science Team
+
+- [Kurayi Chawatama](https://github.com/KurayiChawatama) - Science Team Captain
+- [Toprak Alkaya](https://github.com/Topraka18k)
 - [Kübra Depreli](https://github.com/KubraDepreli)
 - [Meryem Ergün](https://github.com/merimikris)
-- [Toprak Alkaya](https://github.com/Topraka18k)
-- [Umut Demirbaş](https://github.com/Umutdmrbs)
