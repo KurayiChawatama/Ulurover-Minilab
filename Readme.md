@@ -164,3 +164,4 @@ The most complex subsystem, performing two main experiment categories:
 - [Kurayi Chawatama](https://github.com/KurayiChawatama) - Science Team Leader
 - [Meryem Ergün](https://github.com/merimikris)
 - [Toprak Alkaya](https://github.com/Topraka18k)
+- [Umut Demirbaş](https://github.com/Umutdmrbs)
