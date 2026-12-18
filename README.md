@@ -38,6 +38,10 @@ The minilab consists of three interconnected sections that communicate with each
 ### System Diagram
 
 <div style="text-align: center;">
+    <img src="./Images/Readme/Minilab-Sketch.png" alt="Minilab Concept Sketch" title="ULUROVER Minilab Concept Sketch" width="800"/>
+</div>
+
+<div style="text-align: center;">
     <img src="./Images/Readme/Minilab-Labled.svg" alt="Labeled Minilab Schematic" title="Labeled ULUROVER Minilab Schematic" width="800"/>
 </div>
 
@@ -57,6 +61,10 @@ The diagram above illustrates the complete system architecture showing the inter
 ### 1. Weather Station
 
 The weather station provides real-time atmospheric monitoring from the highest point of the rover. Running on an Arduino Nano-based PCB, it continuously collects environmental data.
+
+<div style="text-align: center;">
+    <img src="./Images/Readme/Weatherstation-PCB.jpg" alt="Weather Station PCB Wiring Diagram" title="Weather Station PCB Wiring Diagram" width="800"/>
+</div>
 
 **Monitored Metrics:**
 
@@ -82,6 +90,10 @@ The weather station provides real-time atmospheric monitoring from the highest p
 ### 2. Onboard Minilab (Wetlab)
 
 The wetlab is the core experimental platform, autonomously conducting soil and rock analysis. It comprises three integrated subsystems:
+
+<div style="text-align: center;">
+    <img src="./Images/Readme/Minilab-PCB.png" alt="Minilab PCB Wiring Diagram" title="Minilab PCB Wiring Diagram" width="800"/>
+</div>
 
 #### 2.1 Soil and Rock Weighing Mechanism
 
