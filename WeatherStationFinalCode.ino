@@ -103,7 +103,7 @@ void setup() {
   MQ4.setRegressionMethod(1);
   MQ4.setA(1012.7);
   MQ4.setB(-2.786);
-  MQ4.init(); 
+  MQ4.init();
 
   r0 = 0;
   for (int i = 0; i < 5; i++) {
